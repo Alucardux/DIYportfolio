@@ -1,0 +1,34 @@
+/* Minimal modern tweaks */
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+.navbar-brand { letter-spacing: .2px; }
+
+.card {
+  border-radius: 0.75rem;
+  border: 1px solid rgba(0,0,0,.06);
+  box-shadow: 0 1px 2px rgba(0,0,0,.04);
+}
+
+#strategyCards .card.strategy-card {
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+#strategyCards .card.strategy-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,.08);
+}
+
+.badge.border { border: 1px solid rgba(0,0,0,.1); }
+
+/* subtle page background */
+body.bg-light {
+  background: linear-gradient(180deg, #f8fbff 0%, #f6f7fb 100%);
+}
+
+.table thead th { white-space: nowrap; }
+
+.btn-link { text-decoration: none; }
+.btn-link:hover { text-decoration: underline; }
+  
